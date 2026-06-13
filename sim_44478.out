@@ -1,0 +1,320 @@
+Tue Jun  9 01:14:20 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 470.161.03   Driver Version: 470.161.03   CUDA Version: 11.4     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA A100-SXM...  On   | 00000000:47:00.0 Off |                    0 |
+| N/A   31C    P0    54W / 400W |      0MiB / 40536MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   1  NVIDIA A100-SXM...  On   | 00000000:B7:00.0 Off |                   On |
+| N/A   33C    P0    42W / 400W |     20MiB / 40536MiB |     N/A      Default |
+|                               |                      |              Enabled |
++-------------------------------+----------------------+----------------------+
+|   2  NVIDIA A100-SXM...  On   | 00000000:BD:00.0 Off |                   On |
+| N/A   45C    P0    49W / 400W |     24MiB / 40536MiB |     N/A      Default |
+|                               |                      |              Enabled |
++-------------------------------+----------------------+----------------------+
+
++-----------------------------------------------------------------------------+
+| MIG devices:                                                                |
++------------------+----------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |         Memory-Usage |        Vol|         Shared        |
+|      ID  ID  Dev |           BAR1-Usage | SM     Unc| CE  ENC  DEC  OFA  JPG|
+|                  |                      |        ECC|                       |
+|==================+======================+===========+=======================|
+|  No MIG devices found                                                       |
++-----------------------------------------------------------------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                                  |
+|  GPU   GI   CI        PID   Type   Process name                  GPU Memory |
+|        ID   ID                                                   Usage      |
+|=============================================================================|
+|  No running processes found                                                 |
++-----------------------------------------------------------------------------+
+working with pytorch version 2.0.1+cu117
+with cuda version 11.7
+cudnn enabled: True
+cudnn version: 8500
+Training started at: 2026-06-09 01:14:23.404687
+Namespace(backbone='resnet', opt_level='O0', out_stride=16, dist=False, dataset='cityscapes', autodeeplab='search', use_sbd=False, load_parallel=0, clean_module=0, workers=16, base_size=320, crop_size=321, resize=512, sync_bn=False, freeze_bn=False, loss_type='ce', epochs=40, start_epoch=0, filter_multiplier=8, block_multiplier=5, step=5, alpha_epoch=20, batch_size=6, test_batch_size=6, use_balanced_weights=False, lr=0.025, min_lr=0.001, arch_lr=0.003, lora_rank=16, lora_lr_multiplier=10.0, lr_scheduler='cos', momentum=0.9, weight_decay=0.0003, arch_weight_decay=0.001, nesterov=False, no_cuda=False, use_amp=False, gpu_ids=[0], seed=1, resume='run/cityscapes/cityscapes_search_cvar_lora/experiment_2/checkpoint.pth.tar', checkname='cityscapes_search_cvar_lora', ft=False, eval_interval=1, no_val=False, affine=False, multi_scale=(0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0), cuda=True)
+Found 1488 train images
+Found 1488 train images
+Found 500 val images
+Found 1525 test images
+Using cos LR Scheduler!
+copy param state failed
+copy param param_groups failed
+=> loaded checkpoint 'run/cityscapes/cityscapes_search_cvar_lora/experiment_2/checkpoint.pth.tar' (epoch 7)
+Starting Epoch: 7
+Total Epoches: 40
+
+=>Epoches 7, learning rate = 0.0232,                 previous best = 0.2220
+[Epoch: 7, numImages:  1488]
+Loss: 175.633
+Validation:
+[Epoch: 7, numImages:   498]
+Acc:0.7482111031059594, Acc_class:0.22719751778009228, mIoU:0.17063037158830424, fwIoU: 0.6068417174394825
+Loss: 110.235
+
+=>Epoches 8, learning rate = 0.0226,                 previous best = 0.2220
+[Epoch: 8, numImages:  1488]
+Loss: 170.386
+Validation:
+[Epoch: 8, numImages:   498]
+Acc:0.7245603449313224, Acc_class:0.239922554880772, mIoU:0.17252357922455167, fwIoU: 0.5983267649562647
+Loss: 88.303
+
+=>Epoches 9, learning rate = 0.0220,                 previous best = 0.2220
+[Epoch: 9, numImages:  1488]
+Loss: 165.221
+Validation:
+[Epoch: 9, numImages:   498]
+Acc:0.7653505741841471, Acc_class:0.27594423854500894, mIoU:0.2082467933361562, fwIoU: 0.6414754633786336
+Loss: 64.166
+
+=>Epoches 10, learning rate = 0.0213,                 previous best = 0.2220
+[Epoch: 10, numImages:  1488]
+Loss: 166.435
+Validation:
+[Epoch: 10, numImages:   498]
+Acc:0.7963962930960713, Acc_class:0.26750393322520005, mIoU:0.20978130891626523, fwIoU: 0.6683833491753212
+Loss: 65.656
+
+=>Epoches 11, learning rate = 0.0206,                 previous best = 0.2220
+[Epoch: 11, numImages:  1488]
+Loss: 160.462
+Validation:
+[Epoch: 11, numImages:   498]
+Acc:0.8103404383315062, Acc_class:0.3012323013644121, mIoU:0.24117832503282843, fwIoU: 0.6955420752403162
+Loss: 52.399
+
+=>Epoches 12, learning rate = 0.0198,                 previous best = 0.2412
+[Epoch: 12, numImages:  1488]
+Loss: 156.069
+Validation:
+[Epoch: 12, numImages:   498]
+Acc:0.8016053160756045, Acc_class:0.29200585002723717, mIoU:0.22923241478857326, fwIoU: 0.6813806653601799
+Loss: 56.050
+
+=>Epoches 13, learning rate = 0.0190,                 previous best = 0.2412
+[Epoch: 13, numImages:  1488]
+Loss: 150.658
+Validation:
+[Epoch: 13, numImages:   498]
+Acc:0.784682368090419, Acc_class:0.3045697012677766, mIoU:0.23149995838821516, fwIoU: 0.6794681200423108
+Loss: 59.493
+
+=>Epoches 14, learning rate = 0.0182,                 previous best = 0.2412
+[Epoch: 14, numImages:  1488]
+Loss: 148.256
+Validation:
+[Epoch: 14, numImages:   498]
+Acc:0.8023074170696014, Acc_class:0.3116750795108467, mIoU:0.23983811403962818, fwIoU: 0.6933710242942452
+Loss: 54.749
+
+=>Epoches 15, learning rate = 0.0173,                 previous best = 0.2412
+[Epoch: 15, numImages:  1488]
+Loss: 145.040
+Validation:
+[Epoch: 15, numImages:   498]
+Acc:0.7737582048432813, Acc_class:0.29593289671526346, mIoU:0.22537706484298575, fwIoU: 0.6519892965240758
+Loss: 62.467
+
+=>Epoches 16, learning rate = 0.0164,                 previous best = 0.2412
+[Epoch: 16, numImages:  1488]
+Loss: 141.761
+Validation:
+[Epoch: 16, numImages:   498]
+Acc:0.683404938771529, Acc_class:0.2646943225285622, mIoU:0.1776509356247487, fwIoU: 0.5559007328260432
+Loss: 89.879
+
+=>Epoches 17, learning rate = 0.0154,                 previous best = 0.2412
+[Epoch: 17, numImages:  1488]
+Loss: 138.527
+Validation:
+[Epoch: 17, numImages:   498]
+Acc:0.8130365454411949, Acc_class:0.31045321061229353, mIoU:0.24816085570510837, fwIoU: 0.6953923399615316
+Loss: 50.489
+
+=>Epoches 18, learning rate = 0.0145,                 previous best = 0.2482
+[Epoch: 18, numImages:  1488]
+Loss: 137.953
+Validation:
+[Epoch: 18, numImages:   498]
+Acc:0.8318553569925193, Acc_class:0.31956920072543477, mIoU:0.2673852577483537, fwIoU: 0.7211199869323096
+Loss: 45.767
+
+=>Epoches 19, learning rate = 0.0135,                 previous best = 0.2674
+[Epoch: 19, numImages:  1488]
+Loss: 132.421
+Validation:
+[Epoch: 19, numImages:   498]
+Acc:0.8097598992534134, Acc_class:0.32363624956391757, mIoU:0.2571454459832254, fwIoU: 0.6935662334234541
+Loss: 53.348
+
+=>Epoches 20, learning rate = 0.0125,                 previous best = 0.2674
+[Epoch: 20, numImages:  1488]
+Loss: 129.975
+Validation:
+[Epoch: 20, numImages:   498]
+Acc:0.8215766663096832, Acc_class:0.33619234263282777, mIoU:0.2684099871909785, fwIoU: 0.7148453179780788
+Loss: 49.429
+
+=>Epoches 21, learning rate = 0.0115,                 previous best = 0.2684
+[Epoch: 21, numImages:  1488]
+Loss: 131.546
+Validation:
+[Epoch: 21, numImages:   498]
+Acc:0.8275282885964274, Acc_class:0.3395418053110642, mIoU:0.2727290132878774, fwIoU: 0.7233179983052864
+Loss: 47.045
+
+=>Epoches 22, learning rate = 0.0105,                 previous best = 0.2727
+[Epoch: 22, numImages:  1488]
+Loss: 130.379
+Validation:
+[Epoch: 22, numImages:   498]
+Acc:0.8355082088451129, Acc_class:0.3282804099938214, mIoU:0.27090903032292707, fwIoU: 0.7260410428863995
+Loss: 45.338
+
+=>Epoches 23, learning rate = 0.0096,                 previous best = 0.2727
+[Epoch: 23, numImages:  1488]
+Loss: 127.093
+Validation:
+[Epoch: 23, numImages:   498]
+Acc:0.8446545541882501, Acc_class:0.3421651859786031, mIoU:0.28418663350864115, fwIoU: 0.7403359350988736
+Loss: 42.818
+
+=>Epoches 24, learning rate = 0.0086,                 previous best = 0.2842
+[Epoch: 24, numImages:  1488]
+Loss: 124.326
+Validation:
+[Epoch: 24, numImages:   498]
+Acc:0.8372253797436858, Acc_class:0.34220238926176033, mIoU:0.28171484348861364, fwIoU: 0.7311912148736548
+Loss: 44.392
+
+=>Epoches 25, learning rate = 0.0077,                 previous best = 0.2842
+[Epoch: 25, numImages:  1488]
+Loss: 121.047
+Validation:
+[Epoch: 25, numImages:   498]
+Acc:0.8255826170166277, Acc_class:0.334706675430371, mIoU:0.2741709800221174, fwIoU: 0.7144014899975645
+Loss: 46.970
+
+=>Epoches 26, learning rate = 0.0068,                 previous best = 0.2842
+[Epoch: 26, numImages:  1488]
+Loss: 122.393
+Validation:
+[Epoch: 26, numImages:   498]
+Acc:0.8363435367873483, Acc_class:0.36088353815378404, mIoU:0.29036747492519127, fwIoU: 0.7337288299169331
+Loss: 44.325
+
+=>Epoches 27, learning rate = 0.0060,                 previous best = 0.2904
+[Epoch: 27, numImages:  1488]
+Loss: 119.948
+Validation:
+[Epoch: 27, numImages:   498]
+Acc:0.8435158349409311, Acc_class:0.3658094833078454, mIoU:0.2968303442152398, fwIoU: 0.7441614111530248
+Loss: 42.867
+
+=>Epoches 28, learning rate = 0.0052,                 previous best = 0.2968
+[Epoch: 28, numImages:  1488]
+Loss: 116.504
+Validation:
+[Epoch: 28, numImages:   498]
+Acc:0.8440709007139647, Acc_class:0.35792925678396215, mIoU:0.29340624740870436, fwIoU: 0.743377713725279
+Loss: 42.415
+
+=>Epoches 29, learning rate = 0.0044,                 previous best = 0.2968
+[Epoch: 29, numImages:  1488]
+Loss: 115.168
+Validation:
+[Epoch: 29, numImages:   498]
+Acc:0.8450442109190552, Acc_class:0.3741473084182175, mIoU:0.30171210690937267, fwIoU: 0.7495781257905527
+Loss: 42.349
+
+=>Epoches 30, learning rate = 0.0037,                 previous best = 0.3017
+[Epoch: 30, numImages:  1488]
+Loss: 115.371
+Validation:
+[Epoch: 30, numImages:   498]
+Acc:0.8462234731304297, Acc_class:0.37207774313027886, mIoU:0.30274748000435114, fwIoU: 0.7489756466888589
+Loss: 41.966
+
+=>Epoches 31, learning rate = 0.0030,                 previous best = 0.3027
+[Epoch: 31, numImages:  1488]
+Loss: 116.633
+Validation:
+[Epoch: 31, numImages:   498]
+Acc:0.8472465913491808, Acc_class:0.38210187863343675, mIoU:0.3099578907623, fwIoU: 0.7511343266276845
+Loss: 41.390
+
+=>Epoches 32, learning rate = 0.0024,                 previous best = 0.3100
+[Epoch: 32, numImages:  1488]
+Loss: 113.252
+Validation:
+[Epoch: 32, numImages:   498]
+Acc:0.8483429815987854, Acc_class:0.37065811954971206, mIoU:0.30289242131966393, fwIoU: 0.7508973124264087
+Loss: 41.104
+
+=>Epoches 33, learning rate = 0.0018,                 previous best = 0.3100
+[Epoch: 33, numImages:  1488]
+Loss: 113.612
+Validation:
+[Epoch: 33, numImages:   498]
+Acc:0.8457693629099614, Acc_class:0.37224256119920707, mIoU:0.3020285058004985, fwIoU: 0.7486626394638685
+Loss: 42.119
+
+=>Epoches 34, learning rate = 0.0014,                 previous best = 0.3100
+[Epoch: 34, numImages:  1488]
+Loss: 110.212
+Validation:
+[Epoch: 34, numImages:   498]
+Acc:0.8500081342670449, Acc_class:0.36498593948856495, mIoU:0.30152845599707523, fwIoU: 0.751048045541792
+Loss: 40.664
+
+=>Epoches 35, learning rate = 0.0010,                 previous best = 0.3100
+[Epoch: 35, numImages:  1488]
+Loss: 114.411
+Validation:
+[Epoch: 35, numImages:   498]
+Acc:0.8458866495077948, Acc_class:0.3680458838900633, mIoU:0.302925458319449, fwIoU: 0.7459791818528471
+Loss: 41.906
+
+=>Epoches 36, learning rate = 0.0010,                 previous best = 0.3100
+[Epoch: 36, numImages:  1488]
+Loss: 112.194
+Validation:
+[Epoch: 36, numImages:   498]
+Acc:0.8501151400086296, Acc_class:0.37173250463429, mIoU:0.30561447194241675, fwIoU: 0.75126320786146
+Loss: 40.760
+
+=>Epoches 37, learning rate = 0.0010,                 previous best = 0.3100
+[Epoch: 37, numImages:  1488]
+Loss: 111.125
+Validation:
+[Epoch: 37, numImages:   498]
+Acc:0.8487314885704227, Acc_class:0.37650263785230176, mIoU:0.3092472873732057, fwIoU: 0.7507510320243379
+Loss: 40.988
+
+=>Epoches 38, learning rate = 0.0010,                 previous best = 0.3100
+[Epoch: 38, numImages:  1488]
+Loss: 109.671
+Validation:
+[Epoch: 38, numImages:   498]
+Acc:0.849034779411113, Acc_class:0.37729463315263273, mIoU:0.3085570351108778, fwIoU: 0.752125325813344
+Loss: 40.840
+
+=>Epoches 39, learning rate = 0.0010,                 previous best = 0.3100
+[Epoch: 39, numImages:  1488]
+Loss: 112.780
+Validation:
+[Epoch: 39, numImages:   498]
+Acc:0.8479989580279634, Acc_class:0.3718780303835778, mIoU:0.30413344095575273, fwIoU: 0.7515455049985926
+Loss: 40.996
+Training ended at: 2026-06-10 19:18:25.448043
+Total time elapsed: 1 day, 18:04:02.043356

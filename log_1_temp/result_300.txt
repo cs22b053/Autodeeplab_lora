@@ -1,0 +1,21 @@
+IoU road: 97.25
+IoU sidewalk: 78.72
+IoU building: 89.47
+IoU wall: 48.55
+IoU fence: 48.72
+IoU pole: 49.89
+IoU traffic light: 49.39
+IoU traffic sign: 63.93
+IoU vegetation: 90.51
+IoU terrain: 59.95
+IoU sky: 93.61
+IoU person: 70.97
+IoU rider: 48.07
+IoU car: 91.48
+IoU truck: 64.76
+IoU bus: 66.38
+IoU train: 32.94
+IoU motorcycle: 41.60
+IoU bicycle: 65.03
+
+epoch: 300 Mean IoU: 65.85
